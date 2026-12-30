@@ -1,19 +1,19 @@
 import sys
 
-C, L = map(int, sys.stdin.readline().strip().split())
+L, C = map(int, sys.stdin.readline().strip().split())
 s = list(sys.stdin.readline().strip().split())
 s.sort()
 
-include = [0] * L
+include = [0] * C
 
 cases = []
 
 def promising(level, mo, ja):
-    return mo+ja < C and level < L
+    return mo+ja < L and level < C
 
 def solve(level, mo, ja):
-    if mo+ja == C and mo >= 1 and ja >= 2:
-        cases.append(''.join(s[i] for i in range(L) if include[i]))
+    if mo+ja == L and mo >= 1 and ja >= 2:
+        cases.append(''.join(s[i] for i in range(C) if include[i]))
         return
 
     if(promising(level, mo, ja)):
