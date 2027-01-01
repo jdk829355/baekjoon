@@ -28,6 +28,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | [0015-3sum](https://github.com/jdk829355/baekjoon/tree/master/0015-3sum) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/jdk829355/baekjoon/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/jdk829355/baekjoon/tree/master/0209-minimum-size-subarray-sum) |
+| [0540-single-element-in-a-sorted-array](https://github.com/jdk829355/baekjoon/tree/master/0540-single-element-in-a-sorted-array) |
 | [0643-maximum-average-subarray-i](https://github.com/jdk829355/baekjoon/tree/master/0643-maximum-average-subarray-i) |
 | [1514-path-with-maximum-probability](https://github.com/jdk829355/baekjoon/tree/master/1514-path-with-maximum-probability) |
 | [1584-min-cost-to-connect-all-points](https://github.com/jdk829355/baekjoon/tree/master/1584-min-cost-to-connect-all-points) |
@@ -44,6 +45,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/jdk829355/baekjoon/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/jdk829355/baekjoon/tree/master/0209-minimum-size-subarray-sum) |
+| [0540-single-element-in-a-sorted-array](https://github.com/jdk829355/baekjoon/tree/master/0540-single-element-in-a-sorted-array) |
 | [1631-path-with-minimum-effort](https://github.com/jdk829355/baekjoon/tree/master/1631-path-with-minimum-effort) |
 ## Prefix Sum
 |  |
